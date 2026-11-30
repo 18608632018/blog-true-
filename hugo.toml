@@ -1,1 +1,21 @@
-YmFzZVVSTCA9ICJodHRwczovLzE4NjA4NjMyMDE4LmdpdGh1Yi5pby9ibG9nLXRydWUtLyIKbGFuZ3VhZ2VDb2RlID0gInpoLWNuIgp0aXRsZSA9ICLkuIvmlociCgpbcGFyYW1zXQogIGRlc2NyaXB0aW9uID0gIueUn+a0u+W5tuS4jeS/neivgeS4i+aWh++8jOaJgOS7peW8gOWni+iusOW9leOAgiIKCltbbWVudS5tYWluXV0KICBuYW1lID0gIummlumhtSIKICB1cmwgPSAiLyIKICB3ZWlnaHQgPSAxCgpbW21lbnUubWFpbl1dCiAgbmFtZSA9ICLmlofnq6AiCiAgdXJsID0gIi9wb3N0cy8iCiAgd2VpZ2h0ID0gMgoKW21hcmt1cF0KICBbbWFya3VwLmdvbGRtYXJrXQogICAgW21hcmt1cC5nb2xkbWFyay5yZW5kZXJlcl0KICAgICAgdW5zYWZlID0gdHJ1ZQo=
+baseURL = "https://18608632018.github.io/blog-true-/"
+languageCode = "zh-cn"
+title = "我开始记录，因为生活并不保证下文"
+
+[params]
+  description = ""
+
+[[menu.main]]
+  name = "首页"
+  url = "/"
+  weight = 1
+
+[[menu.main]]
+  name = "文章"
+  url = "/posts/"
+  weight = 2
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
