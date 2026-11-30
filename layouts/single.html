@@ -1,1 +1,7 @@
-e3sgZGVmaW5lICJtYWluIiB9fQo8YXJ0aWNsZT4KICA8aDE+e3sgLlRpdGxlIH19PC9oMT4KICA8ZGl2IGNsYXNzPSJtZXRhIj57eyAuRGF0ZS5Gb3JtYXQgIjIwMDblubQx5pyIMuaXpSIgfX08L2Rpdj4KICB7eyAuQ29udGVudCB9fQo8L2FydGljbGU+Cnt7IGVuZCB9fQo=
+{{ define "main" }}
+<article>
+  <h1>{{ .Title }}</h1>
+  <div class="meta">{{ .Date.Format "2006年1月2日" }}</div>
+  {{ .Content }}
+</article>
+{{ end }}
