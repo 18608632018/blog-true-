@@ -1,1 +1,10 @@
-LS0tCnRpdGxlOiAi5byA5aeL6K6w5b2VIgpkYXRlOiAyMDI2LTExLTMwVDIxOjQxOjAwKzA4OjAwCmRyYWZ0OiBmYWxzZQp0YWdzOiBbIumaj+iusCJdCi0tLQoK5oiR5byA5aeL6K6w5b2V77yM5Zug5Li655Sf5rS75bm25LiN5L+d6K+B5LiL5paH44CCCgrmiJHmhI/or4bliLDvvIzmraTlkI7nmoTmr4/kuIDlpKnpg73mnInlj6/og73mmK/mnIDlkI7kuIDlpKnvvIzkuo7mmK/miJHlvIDlp4vorrDlvZXjgIIK
+---
+title: "开始记录"
+date: 2026-11-30T21:41:00+08:00
+draft: false
+tags: ["随记"]
+---
+
+我开始记录，因为生活并不保证下文。
+
+我意识到，此后的每一天都有可能是最后一天，于是我开始记录。
