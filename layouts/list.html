@@ -1,1 +1,8 @@
-e3sgZGVmaW5lICJtYWluIiB9fQo8aDEgY2xhc3M9InBhZ2UtdGl0bGUiPnt7IC5UaXRsZSB9fTwvaDE+Cjx1bCBjbGFzcz0icG9zdC1saXN0Ij4KICB7eyByYW5nZSAuUGFnZXMgfX0KICA8bGk+PGEgaHJlZj0ie3sgLlJlbFBlcm1hbGluayB9fSI+e3sgLlRpdGxlIH19PC9hPjx0aW1lPnt7IC5EYXRlLkZvcm1hdCAiMjAwNi0wMS0wMiIgfX08L3RpbWU+PC9saT4KICB7eyBlbmQgfX0KPC91bD4Ke3sgZW5kIH19Cg==
+{{ define "main" }}
+<h1 class="page-title">{{ .Title }}</h1>
+<ul class="post-list">
+  {{ range .Pages }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><time>{{ .Date.Format "2006-01-02" }}</time></li>
+  {{ end }}
+</ul>
+{{ end }}
