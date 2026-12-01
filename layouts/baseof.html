@@ -42,7 +42,7 @@
 <body>
 <div class="wrap">
   <header class="site">
-    <div class="title"><a href="{{ "/" | relURL }}">{{ .Site.Title }}</a></div>
+    <div class="title"><a href="{{ .Site.Home.RelPermalink }}">{{ .Site.Title }}</a></div>
     <div class="desc">{{ .Site.Params.description }}</div>
     <nav class="main">
       {{ range .Site.Menus.main }}<a href="{{ .URL | relURL }}">{{ .Name }}</a>{{ end }}
